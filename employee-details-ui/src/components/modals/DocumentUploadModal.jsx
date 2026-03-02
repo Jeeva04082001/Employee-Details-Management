@@ -182,7 +182,7 @@ export default function DocumentUploadModal({
         onClose={() => setViewerOpen(false)}
         pdfUrl={
           existingDoc
-            ? `http://127.0.0.1:8000/media/${existingDoc.file.startsWith("/") ? "" : "/"}${existingDoc.file}`
+            ? `http://127.0.0.1:8009/media/${existingDoc.file.startsWith("/") ? "" : "/"}${existingDoc.file}`
             : null
         }
       />

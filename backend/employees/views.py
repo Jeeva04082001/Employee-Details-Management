@@ -18,6 +18,7 @@ def employees_view(request):
         employees = []
 
         for emp in Employee.objects.all():
+            print(emp,'emp---')
             # get latest uploaded document (if any)
             doc = (
                 EmployeeDocument.objects
@@ -25,6 +26,7 @@ def employees_view(request):
                 .order_by("-id")
                 .first()
             )
+            print(doc,'doc----')
 
             employees.append({
                 "id": emp.id,

@@ -3,3 +3,7 @@ djangorestframework
 mysqlclient
 django-cors-headers
 python-dotenv
+pandas
+python-decouple
+openpyxl
+

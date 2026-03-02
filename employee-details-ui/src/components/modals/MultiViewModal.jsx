@@ -13,7 +13,8 @@ import ZoomOutIcon from "@mui/icons-material/ZoomOut";
 import CloseIcon from "@mui/icons-material/Close";
 import { useEffect, useState } from "react";
 
-const BASE_URL = "http://127.0.0.1:8000";
+
+const BASE_URL = "http://127.0.0.1:8009/api";
 
 export default function MultiViewModal({
   open,

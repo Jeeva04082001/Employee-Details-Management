@@ -1,4 +1,6 @@
-const BASE_URL = "http://127.0.0.1:8000/api";
+const BASE_URL = "http://127.0.0.1:8009/api";
+
+// const BASE_URL = "http://localhost:8009/api";
 
 export async function getEmployees() {
   const res = await fetch(`${BASE_URL}/employees/`);
